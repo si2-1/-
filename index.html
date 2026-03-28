@@ -1,0 +1,235 @@
+<!DOCTYPE html>  
+<html lang="ar" dir="rtl">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>ديار</title>  
+
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;500;700&display=swap" rel="stylesheet">  
+
+<style>  
+body{margin:0;font-family:'Tajawal';background-image:url(photo_2026-03-28_21-21-59.jpg);background-size:cover;background-position:center;}  
+header{text-align:center;padding:20px;}  
+.about{background:white;padding:40px;text-align:center;}  
+.categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;padding:40px;}  
+.card{background:white;padding:30px;border-radius:20px;text-align:center;cursor:pointer;transition:0.3s;}  
+.card:hover{background:#1f5c3b;color:white;transform:translateY(-5px);}  
+.section{display:none;padding:40px;}  
+.store{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:15px;}  
+.store a{display:flex;align-items:center;justify-content:center;height:80px;background:white;border-radius:15px;text-decoration:none;color:#1f5c3b;font-weight:bold;box-shadow:0 5px 15px rgba(0,0,0,0.1);transition:0.3s;}  
+.store a:hover{background:#1f5c3b;color:white;transform:scale(1.05);}  
+.back{background:#1f5c3b;color:white;border:none;padding:10px;border-radius:10px;margin-bottom:20px;cursor:pointer;}  
+.contact{background:#1f5c3b;color:white;text-align:center;padding:40px;}  
+.contact a{color:white;font-weight:bold;text-decoration:none;}  
+
+.quiz{background:white;padding:20px;margin-bottom:20px;border-radius:15px;}  
+.quiz button{margin:5px;padding:8px 15px;background:#1f5c3b;color:white;border:none;border-radius:8px;cursor:pointer;}  
+</style>  
+</head>  
+
+<body>  
+
+<header><h1>ديار</h1></header>  
+
+<div class="about">  
+نحن منصة سعودية وُجدت لتُبرز قوة الإبداع المحلي، من خلال جمع نخبة من المتاجر السعودية تحت سقف واحد.  
+نهدف إلى دعم الاقتصاد المحلي وتمكين العلامات التجارية الوطنية للوصول إلى جمهور أوسع.  
+</div>  
+
+<div class="categories">  
+<div class="card" onclick="openSection('abaya')">عبايات</div>  
+<div class="card" onclick="openSection('perfume')">عطور</div>  
+<div class="card" onclick="openSection('beauty')">تجميل</div>  
+<div class="card" onclick="openSection('kids')">ملابس أطفال</div>  
+<div class="card" onclick="openSection('men')">ثياب رجالية</div>  
+<div class="card" onclick="openSection('dress')">فساتين نسائية</div>  
+<div class="card" onclick="openSection('acc')">اكسسوارات</div>  
+<div class="card" onclick="openSection('rising')">متاجر صاعدة</div>  
+</div>  
+
+<!-- عبايات -->
+<div id="abaya" class="section">
+<button class="back" onclick="back()">رجوع</button>
+<div class="quiz">
+<button onclick="quiz('abaya','luxury')">فخم</button>
+<button onclick="quiz('abaya','simple')">بسيط</button>
+<p id="res-abaya"></p>
+</div>
+<div class="store">
+<a href="https://myscarf.com.sa">MyScarf</a>
+<a href="https://tassl.sa">Tassl</a>
+<a href="https://ayselabaya.com">Aysel</a>
+<a href="https://sol-abaya.com">Sol</a>
+<a href="https://basicabaya.com">Basic</a>
+<a href="https://blue-abaya.com">Blue</a>
+<a href="https://rosybrand.com">Rosy</a>
+<a href="https://sunshineabayah.com">Sunshine</a>
+<a href="https://nawaem.com">Nawaem</a>
+<a href="https://bedoonessm.com">Bedoon Essm</a>
+<a href="https://samahabayas.com">Samah</a>
+<a href="https://bariq.me">Bariq</a>
+<a href="https://ameila-boutique.com">Ameila</a>
+<a href="https://salla.sa/shekh.abaya/category/lWWjQD">SH</a>
+<a href="https://salla.sa/fatima-shopping">Fatima</a>
+<a href="https://salla.sa/lior-lo">Lior</a>
+</div>
+</div>
+
+<!-- عطور -->
+<div id="perfume" class="section">
+<button class="back" onclick="back()">رجوع</button>
+<div class="quiz">
+<button onclick="quiz('perfume','strong')">ثابت</button>
+<button onclick="quiz('perfume','soft')">ناعم</button>
+ <p id="res-perfume"></p>
+</div>
+<div class="store">
+<a href="https://www.goldenscent.com/">Golden Scent</a>
+<a href="https://arabianoud.com/">Arabian Oud</a>
+<a href="https://saudi.naseem.com/">Naseem</a>
+<a href="https://marvel.sa/">Marvel</a>
+<a href="https://infinity-scent.com/">Infinity</a>
+<a href="https://beautys4u.com/">Beautys4u</a>
+<a href="https://parfum.sa/">Perfume.sa</a>
+<a href="https://serat-alteeb.com/">Serat</a>
+<a href="https://www.laverne.com/">Laverne</a>
+<a href="https://www.reefperfumes.com/">Reef</a>
+<a href="https://saudi.ibraqperfumes.com/">Ibraq</a>
+<a href="https://salla.sa/batla-perfume">بتلاء</a>
+<a href="https://3saf.com/ar/">العساف</a>
+</div>
+</div>
+
+<!-- تجميل -->
+<div id="beauty" class="section">
+<button class="back" onclick="back()">رجوع</button>
+<div class="quiz">
+<button onclick="quiz('beauty','natural')">طبيعي</button>
+<button onclick="quiz('beauty','bold')">قوي</button>
+<p id="res-beauty"></p>
+</div>
+<div class="store">
+<a href="https://glaze.sa/">Glaze</a>
+<a href="https://miimz.com/">Miimz</a>
+<a href="https://mrayabeauty.com/">Mraya</a>
+<a href="https://glossigsa.com/">Glossig</a>
+<a href="https://moonglaze.co/">Moon</a>
+<a href="https://so-cosmeticsa.com/">Also</a>
+<a href="https://kdyparis.com/">Kdy</a>
+<a href="https://katiamua.com/">Katia</a>
+<a href="https://tryhiskin.com/">HiSkin</a>
+<a href="https://heartscosmetics.com/">Hearts</a>
+<a href="https://shybeautysa.com/">Shy</a>
+<a href="https://www.asteribeauty.com/">Asteri</a>
+<a href="https://niceonesa.com/">NiceOne</a>
+<a href="https://locabeautysa.com/">Loca</a>
+</div>
+</div>
+
+<!-- أطفال -->
+<div id="kids" class="section">
+<button class="back" onclick="back()">رجوع</button>
+<div class="store">
+<a href="https://kyankids.com">كيان</a>
+<a href="https://salla.sa/bellababydesignss">Bella Baby</a>
+<a href="https://www.instagram.com/m_idea555">Gad</a>
+<a href="#">QUNES</a>
+<a href="#">samiyah design</a>
+<a href="#">Al.batool</a>
+<a href="#">LUNAIRE</a>
+<a href="#">Beauty Wear</a>
+<a href="#">norah_design</a>
+<a href="#">Little princess</a>
+</div>
+</div>
+
+<!-- رجالي -->
+<div id="men" class="section">
+<button class="back" onclick="back()">رجوع</button>
+<div class="store">
+<a href="https://fdeshdashti.com/">فخامة دشداشتي</a>
+<a href="https://altuwijri.com/">التويجري</a>
+<a href="https://alaseel.com/">الأصيل</a>
+<a href="https://ashpel.com/">اشبيل</a>
+<a href="https://alkashik.com/">الكاشخ</a>
+</div>
+</div>
+
+<!-- فساتين -->
+<div id="dress" class="section">
+<button class="back" onclick="back()">رجوع</button>
+<div class="store">
+<a href="https://georgina-fashion.com/">جورجينا</a>
+<a href="https://elliteline.com/">إيليت لاين</a>
+<a href="https://erleina-store.com/">ارلينا</a>
+<a href="https://mleha.com/">مليحة</a>
+<a href="https://hella-sa.com/">هيله</a>
+<a href="https://pearlaysa.com/">بيرلاي</a>
+<a href="https://itsminesa.com/">أتز ماين</a>
+<a href="https://linktr.ee/warazan.sa">ورزان</a>
+<a href="https://ashaa.store">آشاء</a>
+<a href="https://barllina.com">بارلينا</a>
+<a href="https://dana-fashions.com">Dana</a>
+<a href="https://hessafalasi.com">Hessa</a>
+<a href="https://reemalkanhal.com">Reem</a>
+<a href="https://noraalshaikh.com">Nora</a>
+</div>
+</div>
+
+<!-- اكسسوارات -->
+<div id="acc" class="section">
+<button class="back" onclick="back()">رجوع</button>
+<div class="store">
+<a href="https://salla.sa/sun.wave">Sun Wave</a>
+<a href="https://glint-jewels.com/">Glint</a>
+<a href="https://guzelaccessories.com/">Guzel</a>
+<a href="https://raraaccessories.com/">RaRa</a>
+<a href="https://refine-ksa.com/">Refine</a>
+<a href="https://pinklilysa.com/">Pink Lily</a>
+<a href="https://salla.sa/maroonjewellery">Maroon</a>
+<a href="https://mem-11.com/">Mem</a>
+<a href="https://salla.sa/punjra">Punjra</a>
+<a href="https://jam-jewelry99.com/">Jam</a>
+</div>
+</div>
+
+<!-- متاجر صاعدة -->
+<div id="rising" class="section">
+<button class="back" onclick="back()">رجوع</button>
+<div class="store">
+<a href="https://www.instagram.com/m_idea555">متجر فكرة</a>
+</div>
+</div>
+ <script>
+function openSection(id){
+document.querySelector(".categories").style.display="none";
+document.querySelectorAll(".section").forEach(s=>s.style.display="none");
+document.getElementById(id).style.display="block";
+}
+function back(){
+document.querySelector(".categories").style.display="grid";
+document.querySelectorAll(".section").forEach(s=>s.style.display="none");
+}
+function quiz(section,type){
+let text="";
+if(type==="luxury") text="✨ يناسبك Rosy و Sol";
+if(type==="simple") text="🤍 يناسبك Basic و MyScarf";
+if(type==="strong") text="🔥 Arabian Oud مناسب";
+if(type==="soft") text="🌸 Naseem مناسب";
+if(type==="natural") text="✨ Glaze مناسب";
+if(type==="bold") text="💄 Mraya مناسب";
+document.getElementById("res-"+section).innerText=text;
+}
+</script>
+
+<div class="contact">
+<p>نرحّب بجميع المتاجر السعودية الراغبة في الانضمام</p>
+<p>
+<a href="mailto:shatha.ba11@icloud.com?subject=طلب انضمام متجر">
+📧 تواصل معنا
+</a>
+</p>
+</div>
+
+</body>
+</html>
